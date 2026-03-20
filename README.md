@@ -1,2 +1,7 @@
-# nest-api_rest-cli
-Herramienta que automatiza las tareas básicas de una API-Rest
+### API REST de tareas (To-do)
+[ ] Auth con JWT (Guard)
+[ ] Roles: admin puede ver todas, user solo las suyas (RolesGuard + Reflector)
+[ ] Validación con class-validator en todos los DTOs
+[ ] ResponseInterceptor que envuelva todas las respuestas en { data, status }
+[ ] LoggingMiddleware que registre método + url + duración
+[ ] Tests unitarios del servicio principal
